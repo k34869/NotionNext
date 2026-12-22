@@ -6,7 +6,7 @@
 .fa-info:before {
     content: "\f05a";
 }
-#theme-fuwari > main section div aside.
+#theme-fuwari > main section div aside .fuwari-card:has( .fuwari-toc-wrapper),
 .fuwari-profile-card {
     display: none !important;
 }

@@ -6,3 +6,6 @@
 .fa-info:before {
     content: "\f05a";
 }
+.fuwari-profile-card {
+    display: none !important;
+}

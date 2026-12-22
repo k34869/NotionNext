@@ -6,10 +6,10 @@
 .fa-info:before {
     content: "\f05a";
 }
+#theme-fuwari > main section div aside.
 .fuwari-profile-card {
     display: none !important;
 }
-
 #theme-fuwari > main {
     padding-left: .45rem !important;;
     padding-right: .45rem !important;;

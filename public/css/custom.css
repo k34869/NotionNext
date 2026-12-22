@@ -9,3 +9,11 @@
 .fuwari-profile-card {
     display: none !important;
 }
+
+#theme-fuwari > main {
+    padding-left: .45rem !important;;
+    padding-right: .45rem !important;;
+}
+#theme-fuwari > main article.fuwari-card {
+    padding: 1rem !important;;
+}
